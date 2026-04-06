@@ -1,11 +1,10 @@
-package com.example.demo.client;
+package com.example.github.client;
 
-import com.example.demo.model.RepositoryDto;
-import com.example.demo.model.UserDto;
+import com.example.github.model.RepositoryDto;
+import com.example.github.model.UserDto;
 import org.springframework.stereotype.Component;
 import org.springframework.web.reactive.function.client.WebClient;
 import reactor.core.publisher.Flux;
-import reactor.core.publisher.Mono;
 
 @Component
 public class GitHubClient {

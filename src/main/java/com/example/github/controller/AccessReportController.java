@@ -1,6 +1,6 @@
-package com.example.demo.controller;
+package com.example.github.controller;
 
-import com.example.demo.service.AccessReportService;
+import com.example.github.service.AccessReportService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;

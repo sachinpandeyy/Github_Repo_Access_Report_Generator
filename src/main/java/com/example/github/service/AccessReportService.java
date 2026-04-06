@@ -1,7 +1,6 @@
-package com.example.demo.service;
+package com.example.github.service;
 
-import com.example.demo.client.GitHubClient;
-import com.example.demo.model.RepositoryDto;
+import com.example.github.client.GitHubClient;
 import org.springframework.stereotype.Service;
 import reactor.core.publisher.Mono;
 
